@@ -1,0 +1,3 @@
+- PostgreSQL as the Database
+- Prisma as the ORM framework for the backend
+- BFF to help translate HTTP request to gRPC request on the backend (instead of Proxy)
